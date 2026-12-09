@@ -1,0 +1,20 @@
+public class assignment_operation {
+    public static void main(String[] args) {
+        int a = 100;
+
+        a+=50;
+        System.out.println(a);
+
+        a-=50;
+        System.out.println(a);
+
+        a*=50;
+        System.out.println(a);
+
+        a/=50;
+        System.out.println(a);
+
+        a%=50;
+        System.out.println(a);
+    }
+}
